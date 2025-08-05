@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Intern Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dashboard-body">
+  <div class="dashboard-container">
+    <div class="dashboard-card">
+
+      <div class="dashboard-content">
+        <h1>Welcome, <span id="intern-name" class="highlight"></span> 👋</h1>
+        <p><strong>Referral Code:</strong> <span id="ref-code"></span></p>
+        <p><strong>Total Donations:</strong> ₹<span id="donations"></span></p>
+
+        <h2>🎁 Rewards & Unlockables</h2>
+        <ul class="rewards-list">
+          <li>🎖 ₹5,000 – Certificate of Appreciation</li>
+          <li>📜 ₹10,000 – Letter of Recommendation</li>
+          <li>🌟 ₹15,000 – Featured Project Invite</li>
+        </ul>
+      </div>
+
+      <button class="back-btn" onclick="goBack()">← Back to Home</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
